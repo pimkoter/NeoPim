@@ -30,5 +30,32 @@
       conceallevel = 2; # Only conceal hidden text when an alternative is present
       concealcursor = "nc"; # Only conceal text in normal or command mode
     };
+
+    keymaps = [
+      {
+        key = "<C-Left>";
+        mode = "n";
+        action = "<C-w>h";
+        desc = "Move to left split";
+      }
+      {
+        key = "<C-Right>";
+        mode = "n";
+        action = "<C-w>l";
+        desc = "Move to right split";
+      }
+      {
+        key = "<C-Up>";
+        mode = "n";
+        action = "<C-w>k";
+        desc = "Move to upper split";
+      }
+      {
+        key = "<C-Down>";
+        mode = "n";
+        action = "<C-w>j";
+        desc = "Move to lower split";
+      }
+    ];
   };
 }
