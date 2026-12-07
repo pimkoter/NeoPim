@@ -1,5 +1,5 @@
 {
-  config.vim = {
+  vim = {
     luaConfigRC.harpoon = builtins.readFile ./harpoon.lua;
     navigation.harpoon = {
       enable = true;

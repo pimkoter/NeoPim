@@ -1,6 +1,6 @@
 {
 
-  config.vim.languages.java = {
+  vim.languages.java = {
     enable = true;
     #    dap.enable = true;
     extensions = {

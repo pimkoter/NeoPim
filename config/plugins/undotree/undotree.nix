@@ -1,5 +1,5 @@
 {
-  config.vim = {
+  vim = {
     luaConfigRC.undotree = builtins.readFile ./undotree.lua;
     utility.undotree.enable = true;
     keymaps = [

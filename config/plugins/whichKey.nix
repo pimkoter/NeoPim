@@ -1,5 +1,5 @@
 {
-  config.vim.binds.whichKey = {
+  vim.binds.whichKey = {
     enable = true;
     setupOpts = {
       plugins = {

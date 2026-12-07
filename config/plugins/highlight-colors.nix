@@ -1,5 +1,5 @@
 {
-  config.vim.ui.nvim-highlight-colors = {
+  vim.ui.nvim-highlight-colors = {
     enable = true;
     setupOpts = {
       render = "background";

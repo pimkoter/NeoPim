@@ -1,5 +1,5 @@
 {
-  config.vim.languages = {
+  vim.languages = {
     yaml.enable = true;
   };
 }

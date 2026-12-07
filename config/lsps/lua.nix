@@ -1,5 +1,5 @@
 {
-  config.vim.languages = {
+  vim.languages = {
     lua.enable = true;
   };
 }

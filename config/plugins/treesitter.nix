@@ -1,6 +1,6 @@
 { pkgs, ... }:
 {
-  config.vim.treesitter = {
+  vim.treesitter = {
     enable = true;
     addDefaultGrammars = true;
     grammars = pkgs.vimPlugins.nvim-treesitter.allGrammars;

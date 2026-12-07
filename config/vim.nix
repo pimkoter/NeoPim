@@ -1,5 +1,5 @@
 {
-  config.vim = {
+  vim = {
     # Clipboard settings
     clipboard = {
       enable = true;

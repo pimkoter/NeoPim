@@ -1,5 +1,5 @@
 {
-  config.vim = {
+  vim = {
     utility.oil-nvim = {
       enable = true;
       gitStatus.enable = true;

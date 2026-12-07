@@ -1,5 +1,5 @@
 {
-  config.vim = {
+  vim = {
     autopairs.nvim-autopairs = {
       enable = true;
       setupOpts = {

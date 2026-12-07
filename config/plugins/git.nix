@@ -1,5 +1,5 @@
 {
-  config.vim.git = {
+  vim.git = {
     git-conflict.enable = true;
     gitsigns = {
       enable = true;

@@ -1,5 +1,5 @@
 {
-  config.vim = {
+  vim = {
     lsp = {
       enable = true;
       formatOnSave = true;

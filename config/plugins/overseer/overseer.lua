@@ -20,17 +20,6 @@ overseer.setup({
     end,
 
     separator = "─",
-
-    keymaps = {
-      ["q"] = "<CMD>OverseerClose<CR>",
-      ["<CR>"] = "keymap.run_action",
-      ["o"] = "keymap.open",
-      ["<C-f>"] = {
-        "keymap.open",
-        opts = { dir = "float" },
-        desc = "Open output in floating window",
-      },
-    },
   },
 
   task_win = {

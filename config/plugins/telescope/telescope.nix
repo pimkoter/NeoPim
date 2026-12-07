@@ -1,5 +1,5 @@
 {
-  config.vim = {
+  vim = {
     luaConfigRC.telescope = builtins.readFile ./telescope.lua;
     telescope = {
       enable = true;

@@ -1,5 +1,5 @@
 {
-  config.vim.languages = {
+  vim.languages = {
     markdown = {
       enable = true;
       extensions = {

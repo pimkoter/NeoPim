@@ -14,5 +14,5 @@ let
   );
 in
 {
-  config.vim.luaConfigRC = luaContentRC;
+  vim.luaConfigRC = luaContentRC;
 }
