@@ -19,7 +19,7 @@
         "aarch64-darwin"
       ];
 
-      perSystem = { system, pkgs, ... }: {
+      perSystem = { pkgs, ... }: {
         packages.default =
           (inputs.nvf.lib.neovimConfiguration {
             inherit pkgs;
